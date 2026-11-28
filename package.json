@@ -1,0 +1,24 @@
+{
+  "name": "todo-cli",
+  "version": "1.0.0",
+  "description": "A simple command-line todo application built with Node.js and TypeScript",
+  "type": "module",
+  "private": false,
+  "bin": {
+    "todo": "./bin/todo.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "tsx": "^4.0.0",
+    "typescript": "^6.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
